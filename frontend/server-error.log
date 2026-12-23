@@ -1,0 +1,21 @@
+127.0.0.1 - - [23/Dec/2026 01:11:02] "GET /dashboard.html HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:02] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:02] "GET /auth.css HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:02] "GET /routing.js HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:02] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:02] "GET /layout.js HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:03] "GET /auth.js HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:03] "GET /login.html HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:03] code 404, message File not found
+127.0.0.1 - - [23/Dec/2026 01:11:03] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [23/Dec/2026 01:11:03] "GET /register.html HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:04] "GET /dashboard.html HTTP/1.1" 304 -
+127.0.0.1 - - [23/Dec/2026 01:11:04] "GET /new-test.html HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:05] "GET /test-reports.html HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:05] "GET /diagnostic-reports.html HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:05] "GET /manual-review.html HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:06] "GET /diagnosis.html?id=TR-1014 HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:07] "GET /diagnosis.html?evidence=TR-1014-AST&id=TR-1014 HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:07] "GET /diagnosis.html?evidence=TR-1014-AST&id=TR-1014 HTTP/1.1" 304 -
+127.0.0.1 - - [23/Dec/2026 01:11:12] "GET /run.html?id=TR-1015 HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 01:11:12] "GET /run.html?id=TR-1015 HTTP/1.1" 304 -
